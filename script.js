@@ -1,41 +1,3 @@
-// deleteFunction = false;
-// editFunction = false;
-// function createNote() {
-//     const note = document.createElement('div');
-//     note.className = 'branch';
-//     note.textContent = 'New note';
-
-//     const main = document.querySelector('main');
-//     main.appendChild(note);
-// }
-
-// function deleteNote(){
-//     deleteFunction = !deleteFunction;
-//     editFunction = false;
-//     if (deleteFunction == true) {
-//         const branches = document.querySelectorAll('.branch');
-//         branches.forEach(branch => branch.addEventListener('click', () => branch.remove()));
-//     }
-// }
-
-// function editNote(){
-//     editFunction = !editFunction;
-//     deleteFunction = false;
-//     if (editFunction == true) {
-//         const branches = document.querySelectorAll('.branch');
-//         branches.forEach(branch => branch.addEventListener('click', () => {
-//             currentText = branch.textContent;
-//             const editedText = prompt('Edit note:', currentText);
-//             if (editedText !== null && editedText.length > 0){
-//                 branch.textContent = editedText;
-//             }
-//             else{
-//                 branch.textContent = currentText;
-//             }
-//         }));
-//     }
-// }
-
 let deleteToggle = false;
 let editToggle = false;
 let branch = null;
@@ -95,19 +57,3 @@ main.addEventListener('click', (event)=>{
     }
 
 })
-
-// branches.forEach (branch => branch.addEventListener('click',()=>{
-//     if (editToggle == true){
-//         currentText = branch.textContent;
-//         editedText = prompt('Edit Text:',currentText);
-//         if (editedText.length > 0 && editText !== null){
-//             branch.textContent = editedText;
-//         }
-//         else {
-//             branch.textContent = currentText;
-//         }
-//     }
-//     if (deleteToggle == true){
-//         branch.remove();
-//     }
-// }))
