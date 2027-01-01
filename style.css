@@ -1,0 +1,103 @@
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    display: flex;
+    flex-direction: row;
+    background-color: #000000;
+}
+
+header{
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    padding: 20px;
+    box-shadow: 0 5px 10px #d3ecf6;
+    border-radius:15px;
+    background-color: rgb(255,255,255);
+
+}
+
+aside{
+    height: 100vh;
+    padding: 10px;
+    border-right: 1px solid #0d0d0d;
+    box-shadow: 2px 0px 4px #d3ecf6;
+    background-color: rgb(55, 67, 67);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.aside-action{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px #d3ecf6;
+    padding: 10px;
+    background-color: rgb(255,255,255);
+    aspect-ratio: 1 / 1;
+    max-height: 31%;
+    text-align: center;
+    border: 1px solid rgb(0, 0, 0);
+}
+
+.aside-action:hover{
+    transform: scale(1.05);
+}
+main{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.main-branch,.branch{
+    position: relative;
+    width:fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 5px 5px 5px #d3ecf6;
+    padding: 20px;
+    background-color: rgb(255,255,255);
+    padding: 15px;
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 50px;
+    aspect-ratio:4/1;
+
+}
+
+.fas{
+    color: rgb(234, 202, 133);
+}
+
+.activeButton{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    box-shadow: 5px 5px 5px #d3ecf6;
+    padding: 10px;
+    background-color: rgba(251, 135, 135, 0.523);
+    aspect-ratio: 1 / 1;
+    max-height: 31%;
+    text-align: center;
+    border: 1px solid rgb(0, 0, 0);
+}

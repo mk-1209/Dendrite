@@ -1,0 +1,10 @@
+{
+    "editor.snippetSuggestions":"none",
+    "editor.inlineSuggest.enabled":false,
+    "editor.quickSuggestions": {
+        "other": "off",
+        "comments": "off",
+        "strings": "off"
+    },
+
+}
